@@ -2,7 +2,7 @@ import requests
 
 # Tus datos
 SUPABASE_URL = "https://lffdzcgplotvcwafyxgno.supabase.co"
-SUPABASE_KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImxmZHpjZ3Bsb3R2Y3dhZnl4Z25vIiwicm9sZSI6ImFub24iLCJpYXQiOjE3ODUxNjM5NDl9.u_GZg-30dG4p7J4sL_Yd3Q3Vf01r0mKqK9wB4rP1i1Y"
+SUPABASE_KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImxmZHpjZ3Bsb3R2Y3dhZnl4Z25vIiwicm9sZSI6InNlcnZpY2Vfcm9sZSIsImlhdCI6MTc4MjE4NTc2MywiZXhwIjoyMDk3NzYxNzYzfQ.NAQ-FJUCgxwQ8uyYhD50sxVxDJ6qurNcB6MHneX7gZo"
 ODDS_API_KEY = "8ae408075bdb6f2d9b1c5c12f0f8a9cc"
 
 def subir_datos():
